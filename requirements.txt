@@ -7,6 +7,4 @@ scipy>=1.10
 matplotlib>=3.7
 lifelines>=0.27
 shap>=0.44
-sentence-transformers>=2.2
-openai>=1.0
 tqdm>=4.65
