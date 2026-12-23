@@ -42,11 +42,7 @@ MORPH/
     ├── configs/
     ├── morph/
     ├── resources/
-    │   └── driver_genes_list.txt
-    ├── MORPH_ablation/
-    ├── MORPH_case_analysis/
-    ├── MORPH_data_preparation/
-    └── MORPH_survival_comparison/
+        └── driver_genes_list.txt
 ```
 
 Each cohort directory contains `mRNA.csv`, `miRNA.csv`, and `label.csv`. Place `datasets/` at the repository root, alongside the inner `MORPH/` code directory. Keep the driver-gene list in `MORPH/resources/`.
